@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Sistema de Salas SENAC</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="login-body">
+
+  <div class="login-wrapper">
+    <div class="login-left">
+      <div class="brand-box">
+        <span class="brand-tag">SENAC</span>
+        <h1>Sistema de Reservas de Salas</h1>
+        <p>
+          Plataforma administrativa para cadastro, reserva e consulta de ocupação
+          das salas do SENAC.
+        </p>
+      </div>
+
+      <form id="loginForm" class="card-login">
+        <h2>Login do Administrador</h2>
+
+        <div class="input-group">
+          <label for="email">E-mail</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Digite o e-mail do administrador"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label for="senha">Senha</label>
+          <input
+            type="password"
+            id="senha"
+            placeholder="Digite a senha"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn-cadastrar">Entrar</button>
+        <p id="mensagemLogin" class="mensagem"></p>
+      </form>
+    </div>
+
+    <div class="login-right">
+      <img src="img/R.jpg" alt="Logo SENAC" class="login-image" />
+    </div>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

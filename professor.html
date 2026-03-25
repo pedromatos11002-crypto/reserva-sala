@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro de Professor - Sistema de Salas SENAC</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="painel-body">
+
+  <div class="topo-painel">
+    <div class="topo-esquerda">
+      <h1>Cadastro de Professor👨‍🏫</h1>
+      <p>Gerencie os professores cadastrados no sistema.</p>
+    </div>
+
+    <img src="img/R.jpg" alt="Logo SENAC" class="logo-senac" />
+
+    <button class="btn-sair" type="button" onclick="window.location.href='index.html'">Sair</button>
+  </div>
+
+  <div class="menu-azul">
+    <div class="menu-logo">SENAC</div>
+    <a href="professor.html" class="menu-btn ativo">Cadastrar Professor</a>
+    <a href="cadastrar-sala.html" class="menu-btn">Cadastrar Sala</a>
+    <a href="analisar-sala.html" class="menu-btn">Analisar Sala</a>
+  </div>
+
+  <main class="container-professor">
+    <section class="card-professor-form">
+      <h2>Adicionar professor</h2>
+      <p class="subtitulo-card">Preencha os dados abaixo para cadastrar um novo professor.</p>
+
+      <form id="formProfessor">
+        <div class="form-grid">
+          <div class="input-group full">
+            <label for="nomeProfessor">Nome completo</label>
+            <input type="text" id="nomeProfessor" placeholder="Digite o nome completo" required />
+          </div>
+
+          <div class="input-group">
+            <label for="celularProfessor">Número de celular</label>
+            <input type="text" id="celularProfessor" placeholder="Digite o celular" required />
+          </div>
+
+          <div class="input-group">
+            <label for="emailProfessor">E-mail</label>
+            <input type="email" id="emailProfessor" placeholder="Digite o e-mail" required />
+          </div>
+
+          <div class="input-group">
+            <label for="rgProfessor">RG</label>
+            <input type="text" id="rgProfessor" placeholder="Digite o RG" required />
+          </div>
+
+          <div class="input-group">
+            <label for="cpfProfessor">CPF</label>
+            <input type="text" id="cpfProfessor" placeholder="Digite o CPF" required />
+          </div>
+        </div>
+
+        <div class="area-botao">
+          <button type="submit" class="btn-cadastrar">Cadastrar Professor</button>
+          <p id="mensagemProfessor" class="mensagem"></p>
+        </div>
+      </form>
+    </section>
+
+    <section class="card-lista-professor">
+      <h2>Professores cadastrados</h2>
+      <p class="subtitulo-card">Veja abaixo todos os professores registrados.</p>
+      <div id="listaProfessores" class="lista-cards"></div>
+    </section>
+  </main>
+
+  <script src="js/professor.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analisar Sala - Sistema de Salas SENAC</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="painel-body">
+
+  <div class="topo-painel">
+    <div class="topo-esquerda">
+      <h1>Analisar Sala🏫</h1>
+      <p>Consulte as informações das salas cadastradas no sistema.</p>
+    </div>
+
+    <img src="img/R.jpg" alt="Logo SENAC" class="logo-senac" />
+
+    <button class="btn-sair" onclick="window.location.href='index.html'">Sair</button>
+  </div>
+
+  <div class="menu-azul">
+    <div class="menu-logo">SENAC</div>
+    <a href="professor.html" class="menu-btn">Cadastrar Professor</a>
+    <a href="cadastrar-sala.html" class="menu-btn">Cadastrar Sala</a>
+    <a href="analisar-sala.html" class="menu-btn ativo">Analisar Sala</a>
+  </div>
+
+  <main class="container-professor">
+    <section class="card-professor-form">
+      <h2>Selecionar sala</h2>
+      <p class="subtitulo-card">Escolha uma sala cadastrada para visualizar as informações.</p>
+
+      <div class="input-group full">
+        <label for="selectSala">Sala cadastrada</label>
+        <select id="selectSala">
+          <option value="">Selecione uma sala</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="card-lista-professor">
+      <h2>Informações da sala</h2>
+      <p class="subtitulo-card">Os dados da sala escolhida aparecerão abaixo.</p>
+      <div id="resultadoSala" class="lista-cards"></div>
+    </section>
+  </main>
+
+  <script src="js/analisar-sala.js"></script>
+</body>
+</html>

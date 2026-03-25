@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastrar Sala - Sistema de Salas SENAC</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="painel-body">
+
+  <div class="topo-painel">
+    <div class="topo-esquerda">
+      <h1>Cadastro de Sala📚</h1>
+      <p>Cadastre salas, professores e horários no sistema.</p>
+    </div>
+
+    <img src="img/R.jpg" alt="Logo SENAC" class="logo-senac" />
+
+    <button class="btn-sair" type="button" onclick="window.location.href='index.html'">Sair</button>
+  </div>
+
+  <div class="menu-azul">
+    <div class="menu-logo">SENAC</div>
+    <a href="professor.html" class="menu-btn">Cadastrar Professor</a>
+    <a href="cadastrar-sala.html" class="menu-btn ativo">Cadastrar Sala</a>
+    <a href="analisar-sala.html" class="menu-btn">Analisar Sala</a>
+  </div>
+
+  <main class="container-professor">
+    <section class="card-professor-form">
+      <h2>Adicionar sala</h2>
+      <p class="subtitulo-card">Preencha os dados abaixo para cadastrar uma nova sala.</p>
+
+      <form id="formSala">
+        <div class="form-grid">
+          <div class="input-group">
+            <label for="numeroSala">Número da sala</label>
+            <input type="text" id="numeroSala" placeholder="Digite o número da sala" required />
+          </div>
+
+          <div class="input-group">
+            <label for="andar">Andar</label>
+            <select id="andar" required>
+              <option value="">Selecione</option>
+              <option value="Andar A (Primeiro)">Andar A (Primeiro)</option>
+              <option value="Andar B (Segundo)">Andar B (Segundo)</option>
+              <option value="Andar C (Terceiro)">Andar C (Terceiro)</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="numeroTurma">Número da turma</label>
+            <input type="text" id="numeroTurma" placeholder="Digite o número da turma" required />
+          </div>
+
+          <div class="input-group">
+            <label for="professorSala">Professor(a)</label>
+            <select id="professorSala" required>
+              <option value="">Selecione um professor</option>
+            </select>
+          </div>
+
+          <div class="input-group full">
+            <label>Dias da semana</label>
+            <div class="dias-semana">
+              <label><input type="checkbox" name="diasSemana" value="Segunda-feira" /> Segunda-feira</label>
+              <label><input type="checkbox" name="diasSemana" value="Terça-feira" /> Terça-feira</label>
+              <label><input type="checkbox" name="diasSemana" value="Quarta-feira" /> Quarta-feira</label>
+              <label><input type="checkbox" name="diasSemana" value="Quinta-feira" /> Quinta-feira</label>
+              <label><input type="checkbox" name="diasSemana" value="Sexta-feira" /> Sexta-feira</label>
+            </div>
+          </div>
+
+          <div class="input-group full">
+            <label for="horario">Horário</label>
+            <select id="horario" required>
+              <option value="">Selecione</option>
+              <option value="08h às 12h - Matutino">08h às 12h - Matutino</option>
+              <option value="14h às 18h - Vespertino">14h às 18h - Vespertino</option>
+              <option value="19h às 22h - Noturno">19h às 22h - Noturno</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="area-botao">
+          <button type="submit" class="btn-cadastrar">Cadastrar Sala</button>
+          <p id="mensagemSala" class="mensagem"></p>
+        </div>
+      </form>
+    </section>
+
+    <section class="card-lista-professor">
+      <h2>Salas cadastradas</h2>
+      <p class="subtitulo-card">Veja abaixo todas as salas registradas.</p>
+      <div id="listaSalas" class="lista-cards"></div>
+    </section>
+  </main>
+
+  <script src="js/cadastrar-sala.js"></script>
+</body>
+</html>
